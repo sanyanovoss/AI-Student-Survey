@@ -1,0 +1,8 @@
+<?php
+require_once __DIR__ . '/includes/functions.php';
+$pageTitle = 'Про проєкт — AI Study Pulse';
+include __DIR__ . '/includes/header.php';
+?>
+<section class="inner-hero"><span class="eyebrow">ABOUT THE PROJECT</span><h1>AI Study <span class="gradient">Pulse</span></h1><p>Навчальне дослідження використання штучного інтелекту студентами.</p></section>
+<section class="content-panel"><h2>Мета дослідження</h2><p>Мета опитування — з’ясувати, наскільки часто студенти застосовують інструменти штучного інтелекту під час навчання, для яких завдань вони їх використовують, як оцінюють достовірність відповідей та який вплив помічають.</p><h2>Про вебпроєкт</h2><p>Сайт демонструє основи backend-програмування на PHP: обробку даних HTML-форми методом POST, перевірку введених значень, запис відповідей у JSON-файли та формування динамічної сторінки з датою й часом надсилання.</p><div class="author-box"><span class="eyebrow">AUTHOR</span><strong>Новосельський Олександр</strong><span>4КН-26б · Вінницький національний технічний університет</span></div><h2>Джерела</h2><ul class="sources"><li><a href="https://www.php.net/manual/uk/tutorial.firstpage.php" target="_blank" rel="noopener">PHP Manual — Перша динамічна сторінка</a></li><li><a href="https://www.w3schools.com/php/php_forms.asp" target="_blank" rel="noopener">W3Schools — PHP Forms</a></li><li><a href="https://www.w3schools.com/php/php_includes.asp" target="_blank" rel="noopener">W3Schools — PHP Include</a></li><li><a href="https://www.php.net/manual/en/function.json-encode.php" target="_blank" rel="noopener">PHP Manual — json_encode()</a></li></ul></section>
+<?php include __DIR__ . '/includes/footer.php'; ?>
